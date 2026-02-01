@@ -1,0 +1,9 @@
+{
+  "files": [],
+  "references": [],
+  "compilerOptions": {
+    "composite": false
+  },
+  "extends": "./packages/ts-config/tsconfig.base.json"
+}
+
